@@ -1,0 +1,56 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Success | ConnectSpace</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="container">
+    <div class="form-card">
+
+      <div class="brand">
+        <div class="brand-icon">C</div>
+        <div>
+          <div class="brand-name">ConnectSpace</div>
+          <div class="brand-subtitle">STUDENT CONTACT PORTAL</div>
+        </div>
+      </div>
+
+      <div class="success-icon">✓</div>
+
+      <h1>Message received!</h1>
+      <p class="subtitle">
+        Thank you for reaching out. Your information
+        was successfully received by our server.
+      </p>
+
+      <div class="result">
+        <p>
+          <strong>Full Name</strong>
+          <%= name %>
+        </p>
+
+        <p>
+          <strong>Email Address</strong>
+          <%= email %>
+        </p>
+
+        <p>
+          <strong>Your Message</strong>
+          <%= message %>
+        </p>
+      </div>
+
+      <a class="back-button" href="/">← Back to Form</a>
+
+      <p class="footer-note">
+        Thank you for connecting with us.
+      </p>
+
+    </div>
+  </div>
+</body>
+</html>

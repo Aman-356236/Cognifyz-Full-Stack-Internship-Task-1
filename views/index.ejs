@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A modern student contact form.">
+  <title>Contact Us | Cognifyz Project</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="container">
+    <div class="form-card">
+
+      <div class="brand">
+        <div class="brand-icon">C</div>
+        <div>
+          <div class="brand-name">ConnectSpace</div>
+          <div class="brand-subtitle">STUDENT CONTACT PORTAL</div>
+        </div>
+      </div>
+
+      <h1>Let's start a conversation.</h1>
+      <p class="subtitle">
+        Have a question or something to share?
+        Fill out the form below and send us a message.
+      </p>
+
+      <form action="/submit" method="POST">
+
+        <label for="name">Full Name</label>
+        <input
+          type="text"
+          id="name"
+          name="name"
+          placeholder="Enter your full name"
+          required
+        >
+
+        <label for="email">Email Address</label>
+        <input
+          type="email"
+          id="email"
+          name="email"
+          placeholder="you@example.com"
+          required
+        >
+
+        <label for="message">Your Message</label>
+        <textarea
+          id="message"
+          name="message"
+          placeholder="Write your message here..."
+          required
+        ></textarea>
+
+        <button type="submit">Send Message →</button>
+      </form>
+
+      <p class="footer-note">
+        Your information is submitted securely to our server.
+      </p>
+
+    </div>
+  </div>
+</body>
+</html>
